@@ -23,7 +23,7 @@ ComplianceScan is a web-based tool that automates Linux security configuration a
 ## How to Run
 1. Clone the repository:
    ```bash
-   git clone 
+   git clone https://github.com/triptibind03/Automated-security-risk-and-compliance-checklist.git
    ```
 2. Open the project folder.
 3. Open `index.html` in a web browser.
