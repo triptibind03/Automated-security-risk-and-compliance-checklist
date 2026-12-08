@@ -17,8 +17,7 @@ ComplianceScan is a web-based tool that automates Linux security configuration a
 ## Technologies Used
 - HTML5
 - CSS3
-- JavaScript
-- Browser localStorage
+- Python
 
 ## How to Run
 1. Clone the repository:
